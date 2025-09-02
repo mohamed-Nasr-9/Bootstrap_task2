@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <nav class="navbar navbar-dark navbar-expand-lg bg-primary fixed-top">
+    <div class="container-fluid">
+      <!-- <a class="navbar-brand" href="#">Offcanvas dark navbar</a> -->
+      <a class="navbar-brand" href="#">
+        <img
+          src="https://thaka.bing.com/th?q=EDU+Logo&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=1.3&pid=InlineBlock&mkt=en-XA&cc=EG&setlang=en&adlt=strict&t=1&mw=247"
+          alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+        Bootstrap
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar"
+        aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+        aria-labelledby="offcanvasDarkNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Dark offcanvas</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 align-items-center">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="#featured">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#featured">Contact Us</a></li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+            <button class="btn btn-success bg-light text-black" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section
+    class="background-section bg-light py-5 text-center mt-5 d-flex align-items-center justify-content-center text-center">
+    <div class="container text-light">
+      <h1 class="display-4 fw-bold">Welcome to EduSite</h1>
+      <p class="lead">Learn new skills online with top instructors.</p>
+      <a href="#courses" class="btn btn-primary btn-lg">Browse Courses</a>
+    </div>
+  </section>
+
+  <section id="courses" class="py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center text-primary">Course Categories</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <i class="bi bi-laptop display-4 mb-3"></i>
+              <h5 class="card-title">Programming</h5>
+              <p class="card-text">Learn coding, web development, and more.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <i class="bi bi-bar-chart display-4 mb-3"></i>
+              <h5 class="card-title">Business</h5>
+              <p class="card-text">Courses on management, marketing, and finance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <i class="bi bi-brush display-4 mb-3"></i>
+              <h5 class="card-title">Design</h5>
+              <p class="card-text">Graphic design, UX/UI, and more.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4 text-center text-primary">Featured Courses</h2>
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <div class="card text-center h-100">
+            <img
+              src="https://thaka.bing.com/th?q=Brain+Python+Icon&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=1.3&pid=InlineBlock&mkt=en-XA&cc=EG&setlang=en&adlt=strict&t=1&mw=247"
+              class="mx-auto d-block" alt="Course 1" width="80" height="80">
+            <div class="card-body">
+              <h5 class="card-title">Intro to Python</h5>
+              <p class="card-text">Start your programming journey with Python.</p>
+              <a href="#" class="btn btn-outline-primary">Enroll</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card text-center h-100">
+            <img
+              src="https://thaka.bing.com/th?q=Brain+Python+Icon&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=1.3&pid=InlineBlock&mkt=en-XA&cc=EG&setlang=en&adlt=strict&t=1&mw=247"
+              class="mx-auto d-block" alt="Course 1" width="80" height="80">
+            <div class="card-body">
+              <h5 class="card-title">Intro to Python</h5>
+              <p class="card-text">Start your programming journey with Python.</p>
+              <a href="#" class="btn btn-outline-primary">Enroll</a>
+            </div>
+          </div>
+        </div>
+        <!-- Repeat for other featured courses -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Student Feedbacks Section with Carousel -->
+  <section id="feedback" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4 text-center text-primary">Student Feedback</h2>
+      <div id="feedbackCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="d-flex flex-column align-items-center">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle mb-3" width="80"
+                height="80" alt="Student Photo">
+              <h5>Eslam Reda</h5>
+              <p class="text-muted">"Great platform! The courses are well-structured and easy to follow."</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle mb-3" width="80"
+                height="80" alt="Student Photo">
+              <h5>Sarah Ahmed</h5>
+              <p class="text-muted">"I learned so much in a short time. Highly recommended!"</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="https://randomuser.me/api/portraits/men/65.jpg" class="rounded-circle mb-3" width="80"
+                height="80" alt="Student Photo">
+              <h5>Mohamed Ali</h5>
+              <p class="text-muted">"The instructors are very helpful and the content is up-to-date."</p>
+            </div>
+          </div>
+
+        </div>
+        <button class="carousel-control-prev bg-primary" type="button" data-bs-target="#feedbackCarousel"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next bg-primary" type="button" data-bs-target="#feedbackCarousel"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section with 3-4 Questions (Accordion) -->
+  <section id="faq" class="py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center">FAQ</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq1">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1"
+              aria-expanded="true" aria-controls="collapse1">
+              How do I enroll in a course?
+            </button>
+          </h2>
+          <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Click the "Enroll" button on the course you want to join and follow the instructions.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq2">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+              Are the courses self-paced?
+            </button>
+          </h2>
+          <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, you can learn at your own pace and revisit materials anytime.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq3">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+              Will I get a certificate after completion?
+            </button>
+          </h2>
+          <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, you will receive a certificate after successfully completing a course.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq4">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+              How can I contact support?
+            </button>
+          </h2>
+          <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="faq4" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              You can contact us via email or phone listed in the contact section below.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer with 3 Columns -->
+  <footer class="bg-primary text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-4 mb-4">
+          <h5>About EduSite</h5>
+          <p>EduSite is an online platform offering a wide range of courses to help you learn new skills and advance
+            your career.</p>
+        </div>
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="#courses" class="text-white text-decoration-none">Courses</a></li>
+            <li><a href="#featured" class="text-white text-decoration-none">Featured</a></li>
+            <li><a href="#faq" class="text-white text-decoration-none">FAQ</a></li>
+          </ul>
+        </div>
+        <!-- Contact Info -->
+        <div class="col-md-4 mb-4">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-envelope"></i> info@edusite.com</li>
+            <li><i class="bi bi-telephone"></i> +20 123 456 7890</li>
+            <li><i class="bi bi-geo-alt"></i> Cairo, Egypt</li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <small>&copy; 2025 EduSite. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
